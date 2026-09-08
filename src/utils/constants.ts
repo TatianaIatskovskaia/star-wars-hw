@@ -11,6 +11,7 @@ import friend9 from '../assets/friend9.jpg'
 import type {Characters} from "./type";
 
 export const base_url = `https://sw-info-api.herokuapp.com`
+export const api_url = '/api';
 export const version = '/v1';
 export const characters: Characters = {
     luke: {
